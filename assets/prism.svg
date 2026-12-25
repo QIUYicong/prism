@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="84" viewBox="0 0 656 168" role="img" aria-labelledby="prism-title" aria-describedby="prism-desc">
+  <title id="prism-title">PRISM</title>
+  <desc id="prism-desc">An incident beam enters a triangular prism and leaves along three separated paths. The orange path represents the probe and the blue path represents the pump. The word PRISM stands to the right.</desc>
+  <g fill="#5c7a96">
+    <path d="M14 107.4L77.3 86.1L71.3 96.6L14 115.8Z"/>
+    <path d="M128 12L158 64.1L87 83.1Z"/>
+    <path d="M114.6 84L162.2 71.3L169.5 84Z"/>
+    <path d="M114.6 92H174.1L185 110.9Z"/>
+    <path d="M82.1 91.6L190.6 120.7L211 156H45Z"/>
+    <path d="M178.7 86.1L242 107.4V115.8L184.7 96.6Z"/>
+  </g>
+  <path fill="#ce610b" d="M166 64L242 68V76L170.7 72.2Z"/>
+  <path fill="#2b7fe8" d="M196.2 116.5L242 146.4V156L205.1 131.8Z"/>
+  <g fill="#5c7a96">
+    <path d="M284 68H314A26 26 0 0 1 314 120H296V156H284ZM296 80V108H314A14 14 0 0 0 314 80Z"/>
+    <path d="M360 68H390A26 26 0 0 1 398.2 118.7L420 156H406L385 120H372V156H360ZM372 80V108H390A14 14 0 0 0 390 80Z"/>
+    <path d="M444 68H456V156H444Z"/>
+    <path d="M534 68H505A25 25 0 0 0 505 118H513A13 13 0 0 1 513 144H484V156H513A25 25 0 0 0 513 106H505A13 13 0 0 1 505 80H534Z"/>
+    <path d="M562 156V68H576L602 113L628 68H642V156H630V88.5L602 137L574 88.5V156Z"/>
+  </g>
+</svg>
